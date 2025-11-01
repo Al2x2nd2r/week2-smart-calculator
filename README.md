@@ -1,4 +1,3 @@
-markdown
 # Smart Calculator with Search
 
 ## Features
@@ -21,4 +20,5 @@ This calculator uses a simple search method to solve for x in equations. It trie
 - 100 - x = 75 (answer: 25)
 
 ## What I Learned About Search
+
 I learned that even a simple search like this can solve equations with unknown variables. I also saw how search algorithms vary in speed depending on the possibilities of the search. This helped me understand that even small programs can use step-by-step logic to solve problems. 
